@@ -11,7 +11,7 @@ To avoid misunderstandings and reduce comunication overhead, let's describe some
 - width - number of columns
 - height - number of rows
 - area = width * height
-- diffSide = |width - height| + 1
+- sidesDiff = |width - height| + 1
 - wordsNumber = number of already written words
 - rate = (area*diffSide)/wordsNumber
 
